@@ -1,0 +1,41 @@
+import java.util.Scanner;
+
+public class MediaEscolar {
+    public static void main(String[] args) {
+        Scanner entrada = new Scanner(System.in);
+
+        double notaA, notaB, notaC, notaD, notaE, notaF, notaG, notaH;
+        double mediaSem1, mediaSem2, mediaFinal;
+
+        System.out.println("Digite as 8 notas do aluno:");
+        System.out.print("1º Bimestre: ");
+        notaA = entrada.nextDouble();
+        System.out.print("2º Bimestre: ");
+        notaB = entrada.nextDouble();
+        System.out.print("3º Bimestre: ");
+        notaC = entrada.nextDouble();
+        System.out.print("4º Bimestre: ");
+        notaD = entrada.nextDouble();
+        System.out.print("5º Bimestre: ");
+        notaE = entrada.nextDouble();
+        System.out.print("6º Bimestre: ");
+        notaF = entrada.nextDouble();
+        System.out.print("7º Bimestre: ");
+        notaG = entrada.nextDouble();
+        System.out.print("8º Bimestre: ");
+        notaH = entrada.nextDouble();
+
+        // Cálculos
+        mediaSem1 = (notaA + notaB + notaC + notaD) / 4;
+        mediaSem2 = (notaE + notaF + notaG + notaH) / 4;
+        mediaFinal = (mediaSem1 + mediaSem2) / 2;
+
+        // Resultados
+        System.out.println("\n--- Resultados ---");
+        System.out.println("1º Semestre: " + mediaSem1);
+        System.out.println("2º Semestre: " + mediaSem2);
+        System.out.println("Média Final: " + mediaFinal);
+
+        entrada.close();
+    }
+}
