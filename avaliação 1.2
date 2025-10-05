@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class ConversorTemperatura {
+    public static void main(String[] args) {
+        Scanner teclado = new Scanner(System.in);
+
+        double tempC, tempF, tempK;
+
+        System.out.print("Digite a temperatura em Celsius: ");
+        tempC = teclado.nextDouble();
+
+        tempF = (tempC * 9 / 5) + 32;
+        tempK = tempC + 273.15;
+
+        System.out.println("\n--- Conversão de Temperaturas ---");
+        System.out.println("Temperatura em Celsius: " + tempC + " °C");
+        System.out.println("Temperatura em Fahrenheit: " + tempF + " °F");
+        System.out.println("Temperatura em Kelvin: " + tempK + " K");
+
+        teclado.close();
+    }
+}
